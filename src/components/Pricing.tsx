@@ -35,7 +35,7 @@ const plans = [
 
 export default function Pricing() {
     return (
-        <section id="pricing" className="py-24 bg-zinc-950">
+        <section id="pricing" className="py-24">
             <div className="container mx-auto px-6 text-center">
                 <h2 className="text-red-600 font-bold tracking-widest uppercase mb-4 text-sm">Pricing Plans</h2>
                 <h3 className="text-4xl md:text-5xl font-black text-white mb-16">PILIH PAKET SESUAI KEBUTUHANMU</h3>
@@ -49,8 +49,8 @@ export default function Pricing() {
                             transition={{ delay: index * 0.1 }}
                             viewport={{ once: true }}
                             className={`relative p-8 rounded-3xl border ${plan.highlight
-                                    ? "bg-white text-black border-red-600 scale-105 z-10"
-                                    : "bg-black text-white border-white/10"
+                                ? "bg-white text-black border-red-600 scale-105 z-10"
+                                : "bg-black text-white border-white/10"
                                 }`}
                         >
                             {plan.highlight && (
@@ -87,8 +87,8 @@ export default function Pricing() {
                                 whileHover={{ scale: 1.02 }}
                                 whileTap={{ scale: 0.98 }}
                                 className={`w-full py-4 rounded-xl font-bold transition-all duration-300 ${plan.highlight
-                                        ? "bg-red-600 text-white hover:bg-black"
-                                        : "bg-white text-black hover:bg-red-600 hover:text-white"
+                                    ? "bg-red-600 text-white hover:bg-black"
+                                    : "bg-white text-black hover:bg-red-600 hover:text-white"
                                     }`}
                             >
                                 Pilih Paket

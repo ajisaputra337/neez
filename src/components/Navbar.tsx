@@ -13,9 +13,9 @@ const navLinks = [
 
 export default function Navbar() {
     return (
-        <nav className="fixed top-0 z-50 w-full p-6 flex justify-between items-start pointer-events-none">
+        <nav className="fixed top-0 z-[999] w-full p-6 flex justify-between items-start pointer-events-none bg-black/90 backdrop-blur-md border-b border-white/5">
             {/* Logo - Pointer events allowed */}
-            <Link href="/" className="text-3xl font-black tracking-tighter text-white pointer-events-auto">
+            <Link href="/" className="text-5xl font-black tracking-tighter text-white pointer-events-auto">
                 NEEZ<span className="text-red-600">.</span>
             </Link>
 

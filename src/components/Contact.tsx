@@ -5,7 +5,7 @@ import { Instagram, Send, Phone, ArrowUpRight } from "lucide-react";
 
 export default function Contact() {
     return (
-        <footer id="contact" className="py-24 bg-black border-t border-white/5">
+        <footer id="contact" className="py-24 border-t border-white/5">
             <div className="container mx-auto px-6">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                     <div>

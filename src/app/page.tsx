@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <>
       <Navbar />
-      <main className="bg-black">
+      <main>
         <Hero />
         <Portfolio />
         <Pricing />
