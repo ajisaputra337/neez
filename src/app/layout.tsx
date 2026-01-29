@@ -15,14 +15,18 @@ const geist = Geist({
   variable: "--font-geist-sans",
 });
 
+import { FramerProvider } from "~/components/FramerProvider";
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${geist.variable}`}>
       <body className="bg-black text-white antialiased">
-        <InteractiveBackground />
-        {children}
+        <FramerProvider>
+          <InteractiveBackground />
+          {children}
+        </FramerProvider>
       </body>
     </html>
   );

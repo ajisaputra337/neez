@@ -1,0 +1,34 @@
+PENJELASAN OPTIMASI & PERBAIKAN WEBSITE NEEZ (UPDATE TERBARU)
+
+Berikut rincian optimasi teknis terbaru untuk performa, navigasi, dan visual:
+
+1. OPTIMASI LAYOUT & VISIBILITAS (ABOVE THE FOLD)
+   - Font Size Reduction: Ukuran judul Hero (H1) dikurangi sedikit (dari 8xl ke 7xl) agar tombol Call-to-Action (Lihat Karya & Konsultasi) langsung terlihat di layar utama tanpa perlu scroll pada kebanyakan monitor.
+   - Spacing Adjustment: Merapatkan jarak antar elemen di Hero section untuk efisiensi ruang dan keseimbangan visual.
+
+2. FITUR INTERAKTIF PORTFOLIO (LIGHTBOX & HOVER)
+   - Portfolio Lightbox: Menambahkan fitur "Klik untuk Perbesar". Gambar akan muncul dalam pop-up dengan background blur samar (backdrop-blur) yang tetap memperlihatkan konten website di belakangnya secara elegan.
+   - Smart Overlay: Judul karya di dalam pop-up ditempatkan di bawah gambar agar tidak menghalangi detail poster sedikit pun. Desain pop-up dibuat tanpa rounded corner agar fokus tetap pada poster yang tajam.
+   - Hover-to-Reveal: Di bagian gallery, judul dan kategori karya sekarang tersembunyi secara default. Baru muncul lewat animasi halus saat mouse diarahkan (hover) atau saat foto di-tap (mobile). Ini membuat tampilan gallery jauh lebih bersih dan premium.
+   - Section Title: Menambahkan judul besar "OUR PROJECTS" (ukuran 6xl) untuk navigasi section yang lebih jelas.
+
+3. SINKRONISASI DATA DINAMIS
+   - Hero-Portfolio Sync: Foto-foto di bagian Hero (kanan atas) sekarang otomatis mengambil data terbaru dari 'portfolio.ts'. 
+     * Slide 1 & 2: Diambil dari 2 foto terbaru kategori BASIC.
+     * Slide 3: Diambil dari foto terbaru kategori STANDARD.
+     * Slide 4: Diambil dari foto terbaru kategori PREMIUM.
+   - External Data Management: Seluruh data portfolio telah dipindahkan ke 'src/data/portfolio.ts' agar pengelolaan konten di masa depan menjadi jauh lebih mudah bagi pengguna.
+
+4. OPTIMASI HP LOW-TIER
+   - Conditional Rendering: Hanya merender kartu portfolio yang sedang dilihat atau sudah lewat. Hal ini secara drastis mengurangi beban memori pada HP spesifikasi rendah.
+   - GPU-Accelerated Animations: Menggunakan hardware acceleration untuk gerakan melayang di Hero section, memberikan kesan "hidup" tanpa membebani performa browser.
+
+5. PERBAIKAN NAVIGASI & KONTAK
+   - Navbar Z-Index: Ditingkatkan ke z-[9999] untuk menjamin menu navigasi tidak tertutup oleh modal atau section lain.
+   - Direct Action Cards: Kontak kini menggunakan tombol langsung ke WhatsApp & Instagram, mempermudah interaksi cepat antara calon klien dengan Anda.
+
+HASIL AKHIR:
+Website kini memiliki visual yang lebih profesional (bersih), performa yang dioptimalkan untuk mobile, serta sistem data yang sinkron dan mudah dikelola.
+
+TIPS DEVELOPER/USER:
+Daftar gambar di portfolio bisa langsung diedit di 'src/data/portfolio.ts'. Hero section akan otomatis mengikuti urutan terbaru yang Anda masukkan ke file tersebut.
